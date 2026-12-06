@@ -1,0 +1,24 @@
+column,description
+order_id,Unique order ID
+order_date / delivery_date,Date placed / date delivered (late-delivery tail included)
+customer_id,Customer; some customers order 3-6 items (potential repeat returners)
+"city, state, city_tier",Delivery location; Tier 1 / Tier 2
+category,"Chaniya Choli, Kediyu Set, Dupatta / Odhani, Men's Kurta Set, Men's Dhoti-Jacket Set, Oxidised Jewellery, Footwear (Mojari)"
+seller_type,"Brand-owned, or Marketplace local / national seller"
+size,Size ordered
+"list_price_inr, discount_pct, price_paid_inr","Price in INR before discount, discount %, amount customer paid"
+payment_mode,Prepaid or COD
+return_requested,Yes / No
+return_request_date,Date customer raised the return (blank if none)
+days_delivery_to_request,Days between delivery and return request (blank if none). Policy window in this data = 10 days
+return_reason,Reason the customer GAVE (not necessarily the true driver)
+return_status,Not returned / Refunded - full / Refunded - partial (used item) / Refund denied - used item / Rejected - return window expired
+"pickup_date, warehouse_received_date",Reverse pickup and warehouse receipt dates
+qc_grade,"Warehouse inspection: A = sealed/new, B = like new, C = signs of use, D = damaged"
+qc_note,"Inspector's note (e.g. perfume odour, makeup stain, tags missing)"
+refund_amount_inr,Amount refunded to customer
+reverse_logistics_cost_inr,Cost of pickup + transport back + handling
+resale_outcome,Resold as new / Resold open-box (discounted) / Liquidated (bulk lot) / Written off
+recovery_value_inr,Money recovered by reselling; falls as the festive season ends
+net_loss_inr,"refund - recovery + reverse logistics cost, per returned order"
+ASSUMPTIONS,"SIMULATED data for portfolio use, not real company data. Event window assumed 11-19 Oct 2026 (garba nights). Wardrobing is NOT labelled in this file: the dashboard builds its own flag (QC grade C and return request after 11 Oct 2026)."
