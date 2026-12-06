@@ -16,7 +16,7 @@ This project estimates how much of the return loss comes from suspected wardrobi
 |---|---|---|
 | ![Overview](page1_overview.png) | ![Window test](page2_window_test.png) | ![Recovery](page3_recovery.png) |
 
-Full export: [wardrobing_analysis.pdf](wardrobing_analysis.pdf)
+Full export: [wardrobing%20analysis.pdf](wardrobing_analysis.pdf)
 
 ## Key findings
 
