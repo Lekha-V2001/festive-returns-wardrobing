@@ -1,6 +1,6 @@
 # Festive-Wear Returns and Wardrobing: Power BI Dashboard
 
-**Suspected wardrobing is 25% of festive-wear returns but about 40% of the loss. A 5-day return window gives the highest net benefit at a ₹300 goodwill cost per wrongly blocked genuine return.**
+**Suspected wardrobing is 25% of festive-wear returns but about 40% of the loss. A 5-day return window gives the highest net benefit at a ₹300 goodwill cost per blocked return.**
 
 > **All data in this project is simulated.** The wardrobing pattern was built into the data from stated assumptions, so the project shows a method, not real-world results.
 
@@ -28,14 +28,14 @@ Full export: [wardrobing_analysis.pdf](wardrobing%20analysis.pdf)
 
 ### Return-window test
 
-| Window | Wardrobing caught | Genuine returns blocked | Net benefit at ₹300 |
+| Window | Wardrobing caught | Other returns blocked | Net benefit at ₹300 |
 |---|---|---|---|
 | 3 days | 72.9% | 39.5% | ₹139,536 |
 | 5 days | 50.1% | 16.6% | **₹146,251** |
 | 7 days | 29.1% | 5.9% | ₹87,902 |
 | 10 days | 2.3% | 0.1% | ₹8,510 |
 
-Net benefit = wardrobing loss avoided minus (genuine returns blocked × goodwill cost per blocked return). Below about ₹280 per blocked return, a 3-day window is best. Between about ₹280 and ₹720, 5 days is best. Above about ₹720, 7 days is best.
+Net benefit = wardrobing loss avoided minus (other returns blocked × goodwill cost per blocked return). Below about ₹280 per blocked return, a 3-day window is best. Between about ₹280 and ₹720, 5 days is best. Above about ₹720, 7 days is best.
 
 **Recommendation:** pilot a 5-day window on festive wear during peak season, track blocked genuine returns and complaints, and inspect used items (grade C) instead of refunding them in full by default.
 
