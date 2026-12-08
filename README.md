@@ -63,5 +63,5 @@ Power BI (DAX, what-if parameters),Excel.
 
 ## Author
 
-Lekha V | [LinkedIn](https://www.linkedin.com/in/lekha-v-275a2a23a/) | Bengaluru, India
+Lekha V | [LinkedIn]((https://www.linkedin.com/in/lekha-v-275a2a23a/)) | Bengaluru, India
 
